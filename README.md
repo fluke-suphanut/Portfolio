@@ -1,6 +1,8 @@
 # Portfolio
 
-A one-page static personal portfolio site built with HTML, CSS and a little JavaScript.
+![Banner: an open portfolio case holding three sheets with simple shapes, next to a storage box tied with string and a fallen leaf](docs/banner.png)
+
+My 2025 portfolio site: one static page built with HTML, CSS and a little JavaScript. This repository is archived and kept for reference.
 
 Current portfolio: https://suphanut.pages.dev
 
@@ -10,13 +12,13 @@ Current portfolio: https://suphanut.pages.dev
 - Rotates the job titles under the name every 2 seconds.
 - Lists training experience as cards, some with links to certificates.
 - Lists projects as cards with links.
-- Shows contact links in a contact section and contact details in the footer.
+- Shows contact links in a contact section and an email address in the footer.
 - Links to social profiles from the nav bar.
 - Opens and closes the nav menu with a hamburger button on small screens.
 
 ## Why
 
-It was the developer's personal portfolio page in 2025. It presents their experience, projects and contact links at that time. The current portfolio is https://suphanut.pages.dev.
+It was my personal portfolio page in 2025. It shows my experience, projects and contact links as they were then. It has been replaced by https://suphanut.pages.dev.
 
 ## Tech stack
 
